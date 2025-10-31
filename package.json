@@ -1,0 +1,11 @@
+{
+  "name": "bugsnag-error-export",
+  "type": "module",
+  "scripts": { "start": "node export-bugsnag-error.js" },
+  "dependencies": {
+    "csv-stringify": "^6.5.0",
+    "dotenv": "^16.4.5",
+    "luxon": "^3.5.0"
+  },
+  "engines": { "node": ">=20" }
+}
